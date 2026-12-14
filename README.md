@@ -19,4 +19,4 @@ Junior developer building clean, practical web apps. I like to plan a problem pr
 
 Open to junior developer roles and collaboration.
 
-[Portfolio](https://kennah-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/kennedy-peter-2772b83a5/) · [X](https://x.com/kennah_p) · [Behance](https://www.behance.net/kennedypeter4)
+[Portfolio](https://kennedy-peter.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/kennedy-peter-2772b83a5/) · [X](https://x.com/kennah_p) · [Behance](https://www.behance.net/kennedypeter4)
