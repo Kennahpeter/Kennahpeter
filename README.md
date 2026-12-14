@@ -1,6 +1,6 @@
 # Hi, I'm Kennedy Peter 👋
 
-Junior developer building clean, practical web apps. I like to plan a problem properly before writing the code.
+Software engineering student at Moringa School in Nairobi and full-stack developer working with Python, Django, JavaScript and React. I like to plan a problem properly before writing the code.
 
 ## Featured projects
 
@@ -13,7 +13,7 @@ Junior developer building clean, practical web apps. I like to plan a problem pr
 
 ## Tools
 
-![HTML, CSS, JavaScript, React, Vite, Tailwind, Node.js, Postgres, Git](https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,nodejs,postgres,git)
+![Python, Django, HTML, CSS, JavaScript, React, Vite, Tailwind, Node.js, Postgres, Git](https://skillicons.dev/icons?i=python,django,html,css,js,react,vite,tailwind,nodejs,postgres,git)
 
 ## Get in touch
 
