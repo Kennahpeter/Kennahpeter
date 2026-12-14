@@ -1,4 +1,4 @@
-# Kennedy Peter 👋
+# Kennedy Peter 
 
 Full-stack developer · Nairobi
 
