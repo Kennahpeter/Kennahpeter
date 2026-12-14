@@ -2,7 +2,7 @@
 
 Full-stack developer · Nairobi
 
-![Tools](https://skillicons.dev/icons?i=python,django,html,css,js,react,vite,tailwind,nodejs,postgres,git)
+![Tools](https://skillicons.dev/icons?i=html,css,js,react,django)
 
 ## Projects
 
