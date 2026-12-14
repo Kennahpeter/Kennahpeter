@@ -1,4 +1,4 @@
-# Hi, I'm Kennedy Peter 👋
+# Hi, I'm Kennedy Peter 
 
 Software engineering student at Moringa School in Nairobi and full-stack developer working with Python, Django, JavaScript and React. I like to plan a problem properly before writing the code.
 
