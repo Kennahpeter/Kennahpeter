@@ -16,6 +16,4 @@ jobs:
           config_timezone: Africa/Nairobi
           plugin_isocalendar: yes
           plugin_languages: yes
-          plugin_habits: yes
-          plugin_habits_charts: yes
-          plugin_habits_facts: yes
+          base: header
