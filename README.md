@@ -15,6 +15,10 @@ Software engineering student at Moringa School in Nairobi and full-stack develop
 
 ![Python, Django, HTML, CSS, JavaScript, React, Vite, Tailwind, Node.js, Postgres, Git](https://skillicons.dev/icons?i=python,django,html,css,js,react,vite,tailwind,nodejs,postgres,git)
 
+## GitHub activity
+
+![My GitHub metrics](./github-metrics.svg)
+
 ## Get in touch
 
 Open to junior developer roles and collaboration.
